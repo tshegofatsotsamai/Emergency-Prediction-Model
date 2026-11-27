@@ -2,6 +2,7 @@
 
 An AI-assisted passenger assessment system built using the Titanic dataset and a Decision Tree Classifier. The application uses passenger characteristics to estimate historical survival risk and translates the model's output into an emergency assistance level for crew briefing and evacuation-planning purposes.
 
+<img width="1879" height="907" alt="Screenshot 2026-11-27 222027" src="https://github.com/user-attachments/assets/703ba241-95e9-4e88-a0eb-d8973776e0ed" />
 
 ## Project Overview
 
